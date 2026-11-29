@@ -1,0 +1,13 @@
+{
+  "batch_size": 16,
+  "max_iters": 3000,
+  "learning_rate": 0.0003,
+  "min_learning_rate": 3e-05,
+  "warmup_iters": 100,
+  "weight_decay": 0.1,
+  "eval_interval": 50,
+  "eval_batches": 8,
+  "grad_clip": 1.0,
+  "checkpoint_every": 250,
+  "output_dir": "outputs\\bpe_1024"
+}

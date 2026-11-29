@@ -1,0 +1,50 @@
+# BPE Mini-GPT generated samples
+Sampling settings change selection, not learned model weights.
+
+## temperature=0.6, top_k=40, seed=2026
+Prompt: 'The'
+The wor " the the the as of the in of , the carmal of is <unk> the the the to Papf the the to to and was <unk> <unk> the the the , Dlast as and and " a of of the the the , " to f for to the mougill Par .
+
+Prompt: 'In'
+In , , gappal the as of , in of , the the mal of is <unk> by the the to Papf the the to to and was <unk> <unk> the the the , Dlast as and and " a of of the the the , " to f for to the mougill Par .
+
+Prompt: '= '
+= Sw = = = to = = 
+ 
+ = = a = = 
+ 
+ = = = = = = 
+ 
+ = = = = Papf = = = = 
+ 
+ = was = = the = the , = = = = = = = = 
+ 
+ = = = = , = = = = = = = <unk> = 
+ 
+ = =
+
+## temperature=0.8, top_k=40, seed=2026
+Prompt: 'The'
+TheSw , and , to the is to , a inb the call the of is <unk> by bir Halbare for Pa Du Col as maked , Sroy the the , Fer and restin a of of the the that , " a f for to ho of " Par .
+
+Prompt: 'In'
+InSw , and , to the is to , a inb the call the of is <unk> by back Halbare for Pa Du Col as maked , Sroy the the , Fer and restin a of of the the that , " a f for to ho of " Par .
+
+Prompt: '= '
+= Swor " = = = Ry The , a = Jamita = to = 
+ 
+ = and <unk> The = = = The = The FCol = Dided Nan ( the , Dlast = and = " Ruargotes the a , , = = <unk> = = = of " Par =
+
+## temperature=1.0, top_k=40, seed=2026
+Prompt: 'The'
+TheSwor " the the the ask tober in of , the call the of iss restrolived Halbor for Pa Du Col as maked , Sroy the the , Fer and restin a of of the the that , " a f for to hilgoding . 
+ 
+ to D
+
+Prompt: 'In'
+InSwor " the the the ask tober in of , the call the of isgyen <unk> Py to Papfot s Dud be as maked , Sroy the the , Fer and restin a of of the the that , " a f for to hilgoding . 
+ 
+ to D
+
+Prompt: '= '
+= Swor " the = the Ryched , a = Jamsight = to ofiss and <unk> The = = = The = The FCol Hanmakedd of ( the , Dlast = and = " Ro 's = of a , , " = <unk> = = = of " Par D

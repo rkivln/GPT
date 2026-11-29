@@ -36,6 +36,20 @@ python generate.py --checkpoint outputs/quality_v1/checkpoints/best.pt --prompt 
 
 The quality runner refuses to resume if conservative corpus normalization produces a vocabulary that differs from the checkpoint. Its `corpus_audit.json` records newline/control/BOM cleanup and preserves WikiText's meaningful `@-@` markers. In resume mode it audits—but does not remove—internal control-format symbols already present in the baseline tokenizer, because changing them would invalidate the checkpoint. Results live under `outputs/quality_v1/`: `checkpoints/best.pt`, `checkpoints/final.pt`, `training_log.csv`, `loss_curve.png`, `generated_samples.txt`, and `evaluation_report.md`. A lower validation loss/perplexity measures next-character prediction, not general intelligence or fluency. Temperatures `0.6`, `0.8`, and `1.0` change only sampling behavior, never learned weights.
 
+## Byte-level BPE experiment
+
+`train_bpe.py` learns a byte-level BPE vocabulary from the WikiText-2 **training split only**, then initializes a brand-new GPT output head with that vocabulary size. It never attempts to load a character-level checkpoint, because embedding/output matrices are vocabulary-specific. The existing character checkpoints remain unchanged.
+
+```powershell
+# Fresh 512-token BPE model; use --vocab-size 1024 for a larger token vocabulary.
+python train_bpe.py --output-dir outputs\bpe_512 --vocab-size 512 --device cpu
+
+# BPE checkpoints are automatically recognized by the same generation CLI.
+python generate.py --checkpoint outputs\bpe_512\checkpoints\best.pt --prompt "The" --max-new-tokens 200 --temperature 0.8 --top-k 40 --seed 2026 --device cpu
+```
+
+The BPE tokenizer's byte vocabulary and ordered merge rules are saved in `outputs/bpe_512/tokenizer.json` and included in every BPE checkpoint. UTF-8 input round-trips exactly through valid encoded tokens; arbitrary early-generation byte sequences render invalid fragments as `�` rather than crashing. `comparison_report.md` links both models' fixed-seed samples and configurations. Do not compare BPE and character cross-entropy or perplexity as if they share a unit: each BPE token can represent multiple bytes/characters.
+
 ## Architecture and dimensions
 
 ```text

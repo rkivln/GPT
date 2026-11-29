@@ -2,8 +2,8 @@
 from __future__ import annotations
 
 import argparse
+import csv
 import json
-import math
 import random
 from pathlib import Path
 
@@ -60,17 +60,33 @@ def generate_samples(path: Path, model: GPTModel, tokenizer: BPETokenizer, devic
     path.write_text("\n".join(lines), encoding="utf-8")
 
 
-def write_comparison(output_dir: Path, history: list[dict[str, float | int]]) -> None:
-    bpe_final = history[-1]
-    character_report = Path("outputs/quality_v1/evaluation_report.md")
-    character_note = "Character baseline report unavailable."
-    if character_report.is_file():
-        character_note = "Character baseline: see `../quality_v1/evaluation_report.md` and `../quality_v1/generated_samples.txt`."
+def write_comparison(output_dir: Path) -> None:
+    bpe_best = load_checkpoint(output_dir / "checkpoints" / "best.pt")
+    with (output_dir / "training_log.csv").open(newline="", encoding="utf-8") as handle:
+        bpe_final = list(csv.DictReader(handle))[-1]
+    character_path = Path("outputs/quality_v1/checkpoints/best.pt")
+    character = load_checkpoint(character_path) if character_path.is_file() else None
+    bpe_config = bpe_best["model_config"]
+    character_rows = "Character baseline checkpoint unavailable."
+    if character:
+        char_config = character["model_config"]
+        character_rows = (
+            f"| character quality_v1 | {char_config['vocab_size']} | {char_config['block_size']} | "
+            f"{char_config['n_layer']} | {char_config['n_head']} | {char_config['n_embd']} | "
+            f"{float(character.get('best_validation_loss', float('nan'))):.4f} |\n"
+        )
     report = f"""# Character vs BPE Mini-GPT comparison
 
-- {character_note}
-- BPE configuration: `experiment_config.json`; tokenizer: `tokenizer.json`.
-- BPE final: train loss {float(bpe_final['train_loss']):.4f}, validation loss {float(bpe_final['val_loss']):.4f}, validation perplexity {float(bpe_final['val_perplexity']):.2f}.
+## Configuration and best held-out checkpoints
+
+| model | vocabulary | context | layers | heads | embedding | best validation loss |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+{character_rows}| BPE-512 fresh model | {bpe_config['vocab_size']} | {bpe_config['block_size']} | {bpe_config['n_layer']} | {bpe_config['n_head']} | {bpe_config['n_embd']} | {float(bpe_best['best_validation_loss']):.4f} |
+
+- Character samples: `../quality_v1/generated_samples.txt`
+- BPE samples: `generated_samples.txt`
+- BPE training config: `experiment_config.json`; tokenizer rules: `tokenizer.json`; tokenizer-training settings: `bpe_tokenizer_config.json`.
+- BPE final checkpoint: train loss {float(bpe_final['train_loss']):.4f}, validation loss {float(bpe_final['val_loss']):.4f}, validation perplexity {float(bpe_final['val_perplexity']):.2f}.
 
 Both models use the same Transformer depth/heads/embedding defaults and next-token cross entropy, but **their raw loss and perplexity are not directly comparable**: character tokens and BPE tokens represent different units. Compare each model's held-out trajectory and fixed-seed samples in its own tokenization space. BPE generally gives each context position more textual coverage; it is not a pretrained model and starts from freshly initialized weights.
 """
@@ -92,6 +108,11 @@ def main() -> None:
     train_text, val_text = split_text(text)
     tokenizer = BPETokenizer.train(train_text, args.vocab_size, max_training_characters=args.bpe_train_chars or None)
     tokenizer.save(output_dir / "tokenizer.json")
+    (output_dir / "bpe_tokenizer_config.json").write_text(json.dumps({
+        "tokenizer_type": "byte_bpe", "vocab_size_requested": args.vocab_size,
+        "vocab_size_learned": tokenizer.vocab_size, "bpe_training_characters": args.bpe_train_chars,
+        "trained_on": "training split only", "validation_fraction": 0.1,
+    }, indent=2), encoding="utf-8")
     (output_dir / "corpus_audit.json").write_text(json.dumps(audit.to_dict(), indent=2), encoding="utf-8")
     train_ids, val_ids = tokenizer.encode(train_text), tokenizer.encode(val_text)
     if tokenizer.decode(train_ids) != train_text or tokenizer.decode(val_ids) != val_text:
@@ -111,7 +132,7 @@ def main() -> None:
     print(f"Training fresh BPE model: vocab={tokenizer.vocab_size}, train tokens={len(train_ids):,}, val tokens={len(val_ids):,}, device={device}")
     history = trainer.train()
     generate_samples(output_dir / "generated_samples.txt", model, tokenizer, device)
-    write_comparison(output_dir, history)
+    write_comparison(output_dir)
     print(f"Saved BPE tokenizer and checkpoints under {output_dir}")
 
 
