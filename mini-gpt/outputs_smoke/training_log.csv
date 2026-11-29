@@ -1,0 +1,2 @@
+iteration,train_loss,val_loss,learning_rate,elapsed_seconds
+0,5.635421633720398,5.635362267494202,0.0003,0.03918079999857582

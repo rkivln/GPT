@@ -1,0 +1,76 @@
+# Baseline samples
+Sampling changes token selection only; it does not modify model weights.
+
+## temperature=0.6, top_k=40, seed=2026
+Prompt: 'The'
+Thes ttos Hin arg te an abe <ur ausa atis he thed , rirle ilaanr thonorenitank the 
+
+Prompt: 'In'
+Ins ttis Hin arg te an abe <ur ausa ctis he thed , rirle = aan , are d , tank Hese
+
+Prompt: '= '
+= s Ttoson tharg te an abe <ur ausa ctis he thed , rirle = aan , are d , tank Hese
+
+## temperature=0.8, top_k=40, seed=2026
+Prompt: 'The'
+Thes rtoson thagg ner b abedoti ausa ctishh un toClrrirl , laanr thonory icank Hese
+
+Prompt: 'In'
+Ins rtoson thagg ner b abe <ur ausa ctishhoun> , lrrirle = canr thonory icankonthe
+
+Prompt: '= '
+= sortoson thagg ner b abe <ur ausa ctishhoun> , , rirle = canr thonory icankonthe
+
+## temperature=1.0, top_k=40, seed=2026
+Prompt: 'The'
+Thes rtoson thagg ner b abwirer ausa ctishhounpud lrrial , laanr  aonod Hicankonthe
+
+Prompt: 'In'
+Ins rtoson thagg ner b abwirer ausa ctishhoun> <Clrrirlemilaanr  aonod Hicankonthe
+
+Prompt: '= '
+= sortoson thagg ner b abwirer ausa ctishhoun> <Clrrirlemilaanr  aonod Hicankonthe
+
+# quality_v1 final samples
+Sampling changes token selection only; it does not modify model weights.
+
+## temperature=0.6, top_k=40, seed=2026
+Prompt: 'The'
+Thes reas Hand wa the beabe <unk> sa atind . = = Cllor lalilian , athon Hicand Here
+
+Prompt: 'In'
+Ins the of the , the beabe <unk> sa atind s asto , rin the are a athof ticand the 
+
+Prompt: '= '
+= 
+ The , whe wa the beabe <unk> sa atind . = = Cherin In larn , athor Hicand Here
+
+## temperature=0.8, top_k=40, seed=2026
+Prompt: 'The'
+Thes reas Hand wa ner beabed . The a ctish Fungupallrial , larnd thof de icank Here
+
+Prompt: 'In'
+Ins reas Hintag Ster beabedes . Tea ctish Fungupallrial , larnd thof de icank Here
+
+Prompt: '= '
+= 
+ Te Fon = 
+ 
+ 
+ 
+ = 
+ The 
+ 
+ <unk> Phe Rastoullrial , larnd thof de icank Here
+
+## temperature=1.0, top_k=40, seed=2026
+Prompt: 'The'
+Thes reas Hintagg neron abedesi ausa ctiof sungupalrrial , larnd thofory icank Hese
+
+Prompt: 'In'
+Ins res on thagg neron abedesi ausa ctish Fungupalrrial , larnd thofory icank Hese
+
+Prompt: '= '
+= 
+ Ttis Hintagg ner beabedesi ausa ctiof Fungupalrrial , larnd thofory icank Hese
+

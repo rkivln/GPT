@@ -1,0 +1,13 @@
+{
+  "batch_size": 8,
+  "max_iters": 310,
+  "learning_rate": 0.0003,
+  "min_learning_rate": 3e-05,
+  "warmup_iters": 100,
+  "weight_decay": 0.1,
+  "eval_interval": 10,
+  "eval_batches": 2,
+  "grad_clip": 1.0,
+  "checkpoint_every": 10,
+  "output_dir": "outputs\\quality_v1_benchmark"
+}

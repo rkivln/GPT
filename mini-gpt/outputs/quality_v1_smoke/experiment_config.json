@@ -1,0 +1,13 @@
+{
+  "batch_size": 2,
+  "max_iters": 301,
+  "learning_rate": 0.0003,
+  "min_learning_rate": 3e-05,
+  "warmup_iters": 100,
+  "weight_decay": 0.1,
+  "eval_interval": 1,
+  "eval_batches": 1,
+  "grad_clip": 1.0,
+  "checkpoint_every": 1,
+  "output_dir": "outputs\\quality_v1_smoke"
+}

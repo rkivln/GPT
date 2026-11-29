@@ -1,0 +1,44 @@
+# BPE Mini-GPT generated samples
+Sampling settings change selection, not learned model weights.
+
+## temperature=0.6, top_k=40, seed=2026
+Prompt: 'The'
+Theour�man�sen)icles201201ion�amesfirstde201iclesValkyria�comteam�alsofor<unkther)}�geumindBlack۫ass�ill>overelJackets<unkourour��Blackory�otark��ittleumyri�78�sen|Z�umind�manqumgh!es���q�agroesithIIindDD>stf>�over�f��umDlesory�ithtwutumum�4D�
+
+Prompt: 'In'
+In��mainColumbus� 
+ 
+ Rockqu201201ionseason�firstde201icles�>com��alsofor<unkther)}�umind�8char|our|�Rock
+not<unk<unkourour��Blackory�otark��atees>�char{�sen|Z�umind�manqumgh!es���q�agroesithIIindDD>stf>�over�f��umDlesory�ithtwutumum�4D�
+
+Prompt: '= '
+= �art��uring���uurith�ul�tedend�teret�iclesN��Toalso��man�Rockqumanittlechar|our|�Rock
+not<unk<unkourour��Blackory�otark��atees>�char{�sen|Z�umind�manqumgh!es���q�agroesithIIindDD>stf>�over�f��umDlesory�ithtwutumum�4D�
+
+## temperature=0.8, top_k=40, seed=2026
+Prompt: 'The'
+Theour�man�sen)icles201201ion�amesfirstde201endValkyria�comteam�alsofor<unkther)}�geumindBlack۫ass�ill>overelJackets<unkour201��Blackory�otark��ittleumyri�78�sen|Z�umind�manqumgh!es���q�agroesithIIindDD>stf>�over�f��umDlesory�ithtwutumum�4D�
+
+Prompt: 'In'
+In��mainColumbus� 
+ 
+ Rockqu201201ionseason�firstde201icles�>com��alsofor<unkther)}�umind�8char|our|�Rock
+not<unk<unkourour��Blackory�otark��atees>�char{�sen|Z�umind�manqumgh!es���q�agroesithIIindDD>stf>�over�f��umDlesory�ithtwutumum�4D�
+
+Prompt: '= '
+= �art��uring���uurith�ul�tedend�teret�iclesN��Toalso��man�Rockqumanittlechar|our|�Rock
+not<unk<unkourour��Blackory�otark��atees>�char{�sen|Z�umind�manqumgh!es���q�agroesithIIindDD>stf>�over�f��umDlesory�ithtwutumum�4D�
+
+## temperature=1.0, top_k=40, seed=2026
+Prompt: 'The'
+Theour�man�sen)icles201201ion�amesfirstde201endValkyria�comteam�alsofor<unkther)}�geumindBlack۫ass�ill>overelJackets<unkour201��Blackory�otark��ittleumyri�78�sen|Z�umind�manqumgh!es���q�agroesithIIindDD>stf>�over�f��umDlesory�ithtwutumum�4D�
+
+Prompt: 'In'
+In��mainColumbus� 
+ 
+ Rockqu201201ionseason�firstde201icles�>com��alsofor<unkther)}�umind�8char|our|�Rock
+not<unk<unkourour��Blackory�otark��atees>�char{�sen|Z�umind�manqumgh!es���q�agroesithIIindDD>stf>�over�f��umDlesory�ithtwutumum�4D�
+
+Prompt: '= '
+= �art��uring���uurith�ul�tedend�teret�iclesN��Toalso��man�Rockqumanittlechar|our|�Rock
+not<unk<unkourour��Blackory�otark��atees>�char{�sen|Z�umind�manqumgh!es���q�agroesithIIindDD>stf>�over�f��umDlesory�ithtwutumum�4D�

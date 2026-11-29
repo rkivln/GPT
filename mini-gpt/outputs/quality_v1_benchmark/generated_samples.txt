@@ -1,0 +1,66 @@
+# Baseline samples
+Sampling changes token selection only; it does not modify model weights.
+
+## temperature=0.6, top_k=40, seed=2026
+Prompt: 'The'
+Thes 
+
+Prompt: 'In'
+Ins 
+
+Prompt: '= '
+= s 
+
+## temperature=0.8, top_k=40, seed=2026
+Prompt: 'The'
+Thes 
+
+Prompt: 'In'
+Ins 
+
+Prompt: '= '
+= so
+
+## temperature=1.0, top_k=40, seed=2026
+Prompt: 'The'
+Thes 
+
+Prompt: 'In'
+Ins 
+
+Prompt: '= '
+= so
+
+# quality_v1 final samples
+Sampling changes token selection only; it does not modify model weights.
+
+## temperature=0.6, top_k=40, seed=2026
+Prompt: 'The'
+Thes 
+
+Prompt: 'In'
+Ins 
+
+Prompt: '= '
+= s 
+
+## temperature=0.8, top_k=40, seed=2026
+Prompt: 'The'
+Thes 
+
+Prompt: 'In'
+Ins 
+
+Prompt: '= '
+= s 
+
+## temperature=1.0, top_k=40, seed=2026
+Prompt: 'The'
+Thes 
+
+Prompt: 'In'
+Ins 
+
+Prompt: '= '
+= so
+
