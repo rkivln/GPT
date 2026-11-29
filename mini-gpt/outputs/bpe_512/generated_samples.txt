@@ -1,0 +1,39 @@
+# BPE Mini-GPT generated samples
+Sampling settings change selection, not learned model weights.
+
+## temperature=0.6, top_k=40, seed=2026
+Prompt: 'The'
+The land . , " of the frife , <unk> the <unk> <unk> , of of a , pult and a to To ces <unk> <unk> , with mis the of , of the , the the the Bor to on , 's the , frile @-@ . Frevence of and bec
+
+Prompt: 'In'
+In , the Ancuy , dized <unk> the the and An , of of a , pult and a to ins ces <unk> mas <unk> to a the of , of the , the the the des to on , 's the , frile in . Frevence of and bec
+
+Prompt: '= '
+= Sho An Cuy , dized <unk> the Bor <unk> <unk> , of Bra , = = = = Coltur = = = = <unk> = = = = = = = = = Phamplemin = Puset = , = = Mome = = = = d Read
+
+## temperature=0.8, top_k=40, seed=2026
+Prompt: 'The'
+The lat . recuy , dien that , <unk> the <unk> <unk> , of Brilin a ines and <unk> to Teverces <unk> mas <unk> to a Mays , of faceeball hy Bor to ons the to in Pred dower <unk> of Cece of and bec
+
+Prompt: 'In'
+In , the Ancuy , dien that , <unk> the . <unk> In of Brilin a ines and <unk> to Teverces <unk> mas <unk> to a Mays , re faceeball hy Bor to ons the to in Pred dower <unk> of Cece of and bec
+
+Prompt: '= '
+= Sho An Cuy , dien The , = = = <unk> In = Brilin a 25 = 
+ 
+ = Coltur = = = The <unk> = = Mays Acen = , = Phy = <unk> = Putell = , = = Min = 
+ 
+ Frevence = and Dad
+
+## temperature=1.0, top_k=40, seed=2026
+Prompt: 'The'
+The lat . 
+ = " Ispoliened <unk> Iten and Anchopersppica , = = = 
+ 
+ = to Tur = = = The <unk> = = Maysion Ben = , = Phyclemer = Putell = , fraddowerature Fre = B dented M
+
+Prompt: 'In'
+In , the Athilst grondiened <unk> the s and Anch to spre in a ines and a to " the pul mmas <unk> to a Maysion cen faceally the would mer bons dicter @-@ the sess 's ature of Cece of and bec
+
+Prompt: '= '
+= Shode A Cuy , diened <unk> the Borch Anch to spre in a ines and <unk> to Tur ces <unk> 19 , Tav a Maysion cen faceally the would mer bons dicter @-@ the sess 's ature of Cece of and bec
