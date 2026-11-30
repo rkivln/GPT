@@ -1,4 +1,4 @@
-# Mini GPT from Scratch
+# GPT
 
 A small, educational **decoder-only Transformer language model** implemented with Python and PyTorch. This project explores how GPT-style models work internally by building the architecture, tokenizers, training pipeline, and text-generation workflow without using a hosted LLM API or pretrained GPT weights.
 
