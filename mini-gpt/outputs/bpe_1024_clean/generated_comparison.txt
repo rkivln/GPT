@@ -1,0 +1,26 @@
+# Original versus cleaned BPE-1024 generated samples
+settings: temperature=0.8, top_k=40, seed=2026, max_new_tokens=120
+
+## original_bpe_1024
+Prompt: 'The history of artificial intelligence.'
+The history of artificial intelligence. = = = = to = = 
+ 
+ = 
+ 
+ = a = Jamit = = = Mo and <unk> The = = = The = The FCol = Dided Nan ( the , Dl Fer and = " Ruargotes the a , , = = <unk> = = = of " Par =
+
+Prompt: 'The'
+TheSw , and , to the Athing , a inb the call the of is <unk> by back Halbor for Pa Duuly and was <unk> <unk> . Camo , Dl Fer and with " Ruargotes the a , , " the the the <unk> , of " Par .
+
+Prompt: 'In'
+InSw , and , to the Athing , a inb the call the of is <unk> the back Halbor for Pa Duuly and was <unk> <unk> . Camo , Dl Fer and with " Ruargotes the a , , " the the the <unk> , of " Par .
+
+## cleaned_bpe_1024
+Prompt: 'The history of artificial intelligence.'
+The history of artificial intelligence. wen " the the the to the the in incib the cuts. requaougyst and the Harbo funged Duly the and mided wom (36 and Dom Fer of of ", to the Han the 's Papmastuiam Mer that the band the the the
+
+Prompt: 'The'
+The wen " the the the to wills in incib the cuts. requaougyst and the Harbo funged Duly the and mided wom (36 and Dom Fer of of ", to the Han the 's Papmastuiam Mer that the band the the the
+
+Prompt: 'In'
+In wen " the the the to wills in incib the cuts. requaougyst and the Harbo funged Duly the and mided wom (36 and Dom Fer of of ", to the Han the 's Papmastuiam Mer that the band the the the

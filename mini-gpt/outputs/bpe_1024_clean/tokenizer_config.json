@@ -1,0 +1,7 @@
+{
+  "type": "byte_bpe",
+  "vocab_size": 1024,
+  "trained_on": "data/cleaned_wikitext/train.txt",
+  "validation_file": "data/cleaned_wikitext/validation.txt",
+  "training_characters": 9035411
+}

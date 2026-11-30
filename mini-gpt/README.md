@@ -50,6 +50,18 @@ python generate.py --checkpoint outputs\bpe_512\checkpoints\best.pt --prompt "Th
 
 The BPE tokenizer's byte vocabulary and ordered merge rules are saved in `outputs/bpe_512/tokenizer.json` and included in every BPE checkpoint. UTF-8 input round-trips exactly through valid encoded tokens; arbitrary early-generation byte sequences render invalid fragments as `�` rather than crashing. `comparison_report.md` links both models' fixed-seed samples and configurations. Do not compare BPE and character cross-entropy or perplexity as if they share a unit: each BPE token can represent multiple bytes/characters.
 
+## Cleaned WikiText BPE-1024 experiment
+
+`preprocessing.py` builds a separate clean split without altering `data/input.txt` or any existing checkpoint. It removes whitespace-only lines and literal WikiText `<unk>` placeholders, normalizes `@-@`, `@,@`, and `@.@` source markers, converts heading markup to ordinary title text, and preserves lexical words and punctuation. The clean BPE vocabulary is learned only from `data/cleaned_wikitext/train.txt`.
+
+```powershell
+python preprocessing.py
+python train_clean_bpe.py --output-dir outputs\bpe_1024_clean --device cpu
+python generate.py --checkpoint outputs\bpe_1024_clean\checkpoints\best.pt --prompt "The history of artificial intelligence." --max-new-tokens 200 --temperature 0.8 --top-k 40 --seed 2026 --device cpu
+```
+
+Read `outputs/bpe_1024_clean/dataset_audit.md` before comparing experiments. The clean experiment uses the same 2-layer, 4-head, embedding-64, context-64 architecture and 3,000-step schedule as BPE-1024. `evaluation_report.md` compares bits per byte on the same cleaned held-out text and reports whitespace/repetition behavior without suppressing any tokens.
+
 ## Architecture and dimensions
 
 ```text

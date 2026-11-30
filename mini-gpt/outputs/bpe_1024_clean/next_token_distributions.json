@@ -1,0 +1,144 @@
+{
+  "original": {
+    "checkpoint": "outputs/bpe_1024/checkpoints/best.pt",
+    "tokenizer_type": "BPETokenizer",
+    "vocab_size": 1024,
+    "prompt_token_count": 17,
+    "context_tokens_used": 17,
+    "context_window": 64,
+    "model_eval_mode": true,
+    "top_predictions": [
+      {
+        "id": 32,
+        "bytes_hex": "20",
+        "text": " ",
+        "probability": 0.8598565459251404
+      },
+      {
+        "id": 295,
+        "bytes_hex": "200a20",
+        "text": " \n ",
+        "probability": 0.0688096433877945
+      },
+      {
+        "id": 330,
+        "bytes_hex": "200a200a20",
+        "text": " \n \n ",
+        "probability": 0.04572116956114769
+      },
+      {
+        "id": 844,
+        "bytes_hex": "200a200a200a20",
+        "text": " \n \n \n ",
+        "probability": 0.003479079343378544
+      },
+      {
+        "id": 61,
+        "bytes_hex": "3d",
+        "text": "=",
+        "probability": 0.0004078771162312478
+      },
+      {
+        "id": 46,
+        "bytes_hex": "2e",
+        "text": ".",
+        "probability": 0.0003111607802566141
+      },
+      {
+        "id": 298,
+        "bytes_hex": "6c79",
+        "text": "ly",
+        "probability": 0.00029827840626239777
+      },
+      {
+        "id": 344,
+        "bytes_hex": "3030",
+        "text": "00",
+        "probability": 0.00020167998445685953
+      },
+      {
+        "id": 115,
+        "bytes_hex": "73",
+        "text": "s",
+        "probability": 0.0001992590696318075
+      },
+      {
+        "id": 637,
+        "bytes_hex": "77617264",
+        "text": "ward",
+        "probability": 0.00019562749366741627
+      }
+    ]
+  },
+  "cleaned": {
+    "checkpoint": "outputs\\bpe_1024_clean\\checkpoints\\best.pt",
+    "tokenizer_type": "BPETokenizer",
+    "vocab_size": 1024,
+    "prompt_token_count": 17,
+    "context_tokens_used": 17,
+    "context_window": 64,
+    "model_eval_mode": true,
+    "top_predictions": [
+      {
+        "id": 32,
+        "bytes_hex": "20",
+        "text": " ",
+        "probability": 0.9818193912506104
+      },
+      {
+        "id": 46,
+        "bytes_hex": "2e",
+        "text": ".",
+        "probability": 0.00312672252766788
+      },
+      {
+        "id": 44,
+        "bytes_hex": "2c",
+        "text": ",",
+        "probability": 0.002922311658039689
+      },
+      {
+        "id": 45,
+        "bytes_hex": "2d",
+        "text": "-",
+        "probability": 0.0009010604117065668
+      },
+      {
+        "id": 115,
+        "bytes_hex": "73",
+        "text": "s",
+        "probability": 0.0004020137421321124
+      },
+      {
+        "id": 41,
+        "bytes_hex": "29",
+        "text": ")",
+        "probability": 0.0003577383467927575
+      },
+      {
+        "id": 59,
+        "bytes_hex": "3b",
+        "text": ";",
+        "probability": 0.00029502439429052174
+      },
+      {
+        "id": 58,
+        "bytes_hex": "3a",
+        "text": ":",
+        "probability": 0.00022005900973454118
+      },
+      {
+        "id": 116,
+        "bytes_hex": "74",
+        "text": "t",
+        "probability": 0.00021778582595288754
+      },
+      {
+        "id": 292,
+        "bytes_hex": "6c79",
+        "text": "ly",
+        "probability": 0.00020587323524523526
+      }
+    ]
+  }
+}

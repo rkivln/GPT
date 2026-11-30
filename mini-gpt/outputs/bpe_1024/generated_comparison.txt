@@ -1,0 +1,58 @@
+# Fixed-seed checkpoint comparison
+settings: temperature=0.8, top_k=40, seed=2026, max_new_tokens=120
+
+## Byte-normalized held-out evaluation
+- character_quality_v1: 3.2802 bits/byte over 50,024 bytes (49,999 predicted tokens)
+- bpe_512: 2.8750 bits/byte over 50,024 bytes (30,693 predicted tokens)
+- bpe_1024: 2.7330 bits/byte over 50,024 bytes (26,405 predicted tokens)
+
+## character_quality_v1
+Prompt: 'The history of artificial intelligence.'
+The history of artificial intelligence.s Th son the g neron abedesin tea ctiof Fungupallrial , larnd thof de icank Here iound rleve . = = = 
+ = 
+ 
+ = = 
+ = Hav
+
+Prompt: 'The'
+Thes reas Hind wa ner beabed . The a ctish Fungupallrial , larnd thof de icank Here iound rlevo . = = = 
+ = 
+ 
+ = = 
+ = Hav
+
+Prompt: 'In'
+Ins res on the g neron abedesin tea ctish Futhe Clror lalilard , athory icank Hese iound rlevo . = = = 
+ = 
+ 
+ = = 
+ = Hav
+
+## bpe_512
+Prompt: 'The history of artificial intelligence.'
+The history of artificial intelligence. , the Anland of the frife , How and Anchopersppre in a ines and <unk> to Tsurces <unk> mas <unk> to a Mays , of faceeball hy Bor to ons the to in the s dower . 
+ Frevence of and Dad
+
+Prompt: 'The'
+The lass . recuy , day to <unk> the Borch Anchopersppica , pult and a to Ts ces <unk> mas <unk> to a Mays , re faceeball hy Bor to ons the to in the s dower . 
+ Frevence of and Dad
+
+Prompt: 'In'
+In , the Ancuy , dien that , <unk> the . <unk> In of Brilin a ines and <unk> to Tsurces <unk> mas <unk> to a Mays , re faceeball hy Bor to ons the to in Pred dower . 
+ Frevence of and Dad
+
+## bpe_1024
+Prompt: 'The history of artificial intelligence.'
+The history of artificial intelligence. = = = = to = = 
+ 
+ = 
+ 
+ = a = Jamit = = = Mo and <unk> The = = = The = The FCol = Dided Nan ( the , Dl Fer and = " Ruargotes the a , , = = <unk> = = = of " Par =
+
+Prompt: 'The'
+TheSw , and , to the Athing , a inb the call the of is <unk> by back Halbor for Pa Duuly and was <unk> <unk> . Camo , Dl Fer and with " Ruargotes the a , , " the the the <unk> , of " Par .
+
+Prompt: 'In'
+InSw , and , to the Athing , a inb the call the of is <unk> the back Halbor for Pa Duuly and was <unk> <unk> . Camo , Dl Fer and with " Ruargotes the a , , " the the the <unk> , of " Par .
+
+Raw validation loss/perplexity is intentionally omitted from this comparison because token units differ. Bits per byte uses the same held-out raw-text prefix for all models.
